@@ -32,7 +32,7 @@ manasa = {
     "currently_exploring": [
         "Large Language Models",
         "AI-powered applications",
-        "Full-stack development"
+        
     ],
     "motto": "Dream it. Build it. Improve it. ✨"
 }
