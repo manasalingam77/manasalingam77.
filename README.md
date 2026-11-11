@@ -1,7 +1,7 @@
 ::: {align="center"}
-# ✦ Lingam Manasa ✦
+# * Lingam Manasa *
 
-### `CODE` • `CREATE` • `INNOVATE`
+###  `CREATE` • `INNOVATE`
 
 `<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Python+%7C+Java+%7C+Generative+AI;Building+useful+projects+with+technology;Always+learning%2C+always+creating+%E2%9C%A8" alt="Typing introduction" />`{=html}
 
