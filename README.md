@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Arial&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=B.Tech+Student;Python+%7C+Java+%7C+C;AI+%26+Machine+Learning+Enthusiast;Always+Learning+Something+New!" />
 </p>
 
-I'm a B.Tech 3rd Year student interested in programming, Artificial Intelligence, Machine Learning and Data Analytics.
+I'm a B.Tech 3rd Year student interested in programming, Artificial Intelligence and Data Analytics.
 
 ## Current Status
 - 🎓 Pursuing B.Tech (3rd Year)
@@ -18,8 +18,6 @@ I'm a B.Tech 3rd Year student interested in programming, Artificial Intelligence
 - C
 - SQL
 - GitHub
-- Machine Learning
-- Artificial Intelligence
 
 ## Coding Profiles
 - [LeetCode](https://leetcode.com/u/manasa_1777)
@@ -39,13 +37,9 @@ I'm a B.Tech 3rd Year student interested in programming, Artificial Intelligence
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manasalingam77&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=manasalingam77&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manasalingam77&layout=compact&theme=tokyonight" width="48%" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manasalingam77&layout=compact&theme=tokyonight" />
-</p>
-
 <p align="center">
   Thanks for visiting my profile! 😊
 </p>
