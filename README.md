@@ -23,7 +23,7 @@ I'm Manasa, a B.Tech 3rd Year student interested in programming, AI, Machine Lea
 ## ⚡ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,SQL,git,github,vscode" />
 </p>
 
 ## 🚀 My Projects
