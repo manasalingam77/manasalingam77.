@@ -9,7 +9,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=700&color=00CFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;B.Tech+Computer+Science+Student;Python+%7C+Java+%7C+C;AI+%26+Machine+Learning+Enthusiast;Turning+Ideas+Into+Projects" />
 </p>
 
-## 🌸 About Me
+## 👩‍🎓 About Me
 
 I'm Manasa, a B.Tech 3rd Year student interested in programming, AI, Machine Learning and Data Analytics.
 
@@ -28,7 +28,6 @@ I'm Manasa, a B.Tech 3rd Year student interested in programming, AI, Machine Lea
 
 ## 🚀 My Projects
 
-- **Bharat Voice Saathi**
 - **AI-Powered Chatbot**
 - **Brandflow AI**
 - **ResumeIQ AI**
@@ -52,5 +51,5 @@ I'm Manasa, a B.Tech 3rd Year student interested in programming, AI, Machine Lea
 </p>
 
 <p align="center">
-  ✨ <b>Dream • Code • Create • Repeat</b> ✨
+  ✨ <b>Innovating Ideas • Engineering Possibilities</b> ✨
 </p>
