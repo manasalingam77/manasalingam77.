@@ -2,7 +2,7 @@
 # Hey, I'm Lingam Manasa 👋
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7B2FF7&height=180&section=header&text=LINGAM MANASA&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7B2FF7&height=180&section=header&text=LINGAMMANASA&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
